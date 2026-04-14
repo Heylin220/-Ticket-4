@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <form class="box">
+  <h3>Envío avanzado</h3>
+  <input type="number" id="weight" placeholder="Peso">
+
+  <select id="international">
+    <option value="true">Internacional</option>
+    <option value="false">Local</option>
+  </select>
+
+  <select id="urgent">
+    <option value="true">Urgente</option>
+    <option value="false">Normal</option>
+  </select>
+
+  <button onclick="shippingRules()">Calcular</button>
+  <p id="res4"></p>
+    </form>
+    <script src="js/index.js"></script>
+</body>
+</html>
